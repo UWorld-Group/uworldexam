@@ -78,8 +78,8 @@ UWorld Exam brings together years of past exam questions for Korean **national t
    [최신 릴리스](https://github.com/UWorld-Group/uworldexam/releases/latest)에서 설치 파일을 내려받습니다.
 2. Run it and follow the installer. The installer is code-signed by **유월드 (UWorld)**.
    실행하면 설치가 진행됩니다. 설치 파일은 "유월드" 이름으로 서명되어 있습니다.
-3. *(Optional)* Verify the file with `SHA256SUMS.txt` from the same release:
-   *(선택)* 같은 릴리스의 `SHA256SUMS.txt` 로 파일이 변조되지 않았는지 확인할 수 있습니다.
+3. *(Optional)* Check that the file's SHA256 matches the value in the release notes:
+   *(선택)* 릴리스 설명에 적힌 SHA256 값과 비교해 파일이 변조되지 않았는지 확인할 수 있습니다.
    ```powershell
    Get-FileHash .\UWorldExam-<version>-windows-x64-setup.exe -Algorithm SHA256
    ```
