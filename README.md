@@ -18,9 +18,9 @@
 
 ## Why UWorld Exam · 왜 유월드 기출인가
 
-UWorld Exam brings together years of past exam questions for Korean **national technical certifications** (Craftsman, Industrial Engineer, Engineer, Master Craftsman and more) and **civil service exams**, and turns them into a complete study system — not just a question bank.
+UWorld Exam brings together years of past exam questions for Korean **civil service exams**, **national technical certifications** (Craftsman, Industrial Engineer, Engineer, Master Craftsman and more) and **school exams** (CSAT, official mock tests, nationwide achievement tests and GED), and turns them into a complete study system — not just a question bank.
 
-유월드 기출은 국가기술자격증(기능사·산업기사·기사·기능장 등)과 공무원 시험의 회차별 기출문제를 모아, 단순한 문제 모음이 아니라 **처음 공부부터 시험 직전 마무리까지** 이어지는 학습 도구로 만들었습니다.
+유월드 기출은 공무원시험, 국가기술자격증(기능사·산업기사·기사·기능장 등), 학교교육(수능·모의평가·학력평가·검정고시)의 회차별 기출문제를 모아, 단순한 문제 모음이 아니라 **처음 공부부터 시험 직전 마무리까지** 이어지는 학습 도구로 만들었습니다.
 
 ## Features · 주요 기능
 
